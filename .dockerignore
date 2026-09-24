@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+analytics/plots/
+analytics/*.joblib
+data_pipeline/output/
+support_assistant/__pycache__/

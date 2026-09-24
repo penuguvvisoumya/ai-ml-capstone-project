@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+.git/
+
+# Python and tool caches
+.pytest_cache/
+.mypy_cache/
+
+# Local ChromaDB runtime files
+support_assistant/chroma_db/
+
+# Generated data pipeline outputs
+data_pipeline/output/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
