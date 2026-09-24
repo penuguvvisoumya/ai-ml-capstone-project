@@ -313,3 +313,15 @@ Module 3 was tested using:
 The detailed Module 3 results are available in:
 
 `support_assistant/README.md`
+
+## Project Status
+
+The three capstone modules have been implemented and tested locally.
+
+Module 1 covers web scraping, data cleaning, SQLite database creation, SQL queries, and SQL/Pandas comparison.
+
+Module 2 covers exploratory data analysis, preprocessing, classification models, class imbalance, hyperparameter tuning, model comparison, and fare regression.
+
+Module 3 covers local embeddings, ChromaDB retrieval, LangGraph routing, structured responses, FastAPI, and Docker.
+
+The default support assistant mode uses MOCK_LLM=1 so the application can be tested without an API key or network access.
