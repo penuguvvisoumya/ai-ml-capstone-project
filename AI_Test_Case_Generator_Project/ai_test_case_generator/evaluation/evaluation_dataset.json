@@ -1,0 +1,66 @@
+[
+  {
+    "feature_name": "User sign-in",
+    "user_story": "As a registered user, I want to sign in so that I can access my account.",
+    "acceptance_criteria": [
+      "A registered email address and valid password are required.",
+      "The system rejects an incorrect password.",
+      "Only authenticated users can view account details."
+    ],
+    "include_security_tests": true,
+    "include_usability_tests": true,
+    "max_test_cases": 15,
+    "generation_mode": "rules"
+  },
+  {
+    "feature_name": "Order quantity validation",
+    "user_story": "As a shopper, I want to enter a quantity so that I can order the required number of units.",
+    "acceptance_criteria": [
+      "Quantity must be at least 1 and no more than 20 units.",
+      "Quantity is required before adding an item to the cart."
+    ],
+    "include_security_tests": false,
+    "include_usability_tests": false,
+    "max_test_cases": 10,
+    "generation_mode": "rules"
+  },
+  {
+    "feature_name": "Document upload",
+    "user_story": "As an employee, I want to upload a supporting document so that my request can be reviewed.",
+    "acceptance_criteria": [
+      "Only PDF files are accepted.",
+      "The maximum supported file size is 5 MB.",
+      "The uploaded document is associated with the current employee request."
+    ],
+    "include_security_tests": true,
+    "include_usability_tests": true,
+    "max_test_cases": 12,
+    "generation_mode": "rules"
+  },
+  {
+    "feature_name": "Profile update",
+    "user_story": "As an authenticated user, I want to update my profile so that my contact information stays current.",
+    "acceptance_criteria": [
+      "A valid email address is required.",
+      "The system displays a confirmation message after a successful profile update.",
+      "Users can update only their own profile."
+    ],
+    "include_security_tests": true,
+    "include_usability_tests": true,
+    "max_test_cases": 15,
+    "generation_mode": "rules"
+  },
+  {
+    "feature_name": "Search filters",
+    "user_story": "As a customer, I want to filter the product catalogue so that I can find relevant products.",
+    "acceptance_criteria": [
+      "Selected category filters are applied to the product results.",
+      "The clear-filters action removes all active filters.",
+      "An empty result set displays a helpful message."
+    ],
+    "include_security_tests": false,
+    "include_usability_tests": true,
+    "max_test_cases": 15,
+    "generation_mode": "rules"
+  }
+]

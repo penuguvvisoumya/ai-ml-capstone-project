@@ -1,0 +1,15 @@
+{
+  "feature_name": "Account registration",
+  "user_story": "As a new customer, I want to create an account so that I can securely access the application.",
+  "acceptance_criteria": [
+    "A valid email address and password are required to create an account.",
+    "The system must reject an email address that is already registered.",
+    "The password must contain at least 12 characters.",
+    "Only authenticated users can view account profile details."
+  ],
+  "context": "Confirm any password rules beyond the stated minimum with the product owner.",
+  "include_security_tests": true,
+  "include_usability_tests": true,
+  "max_test_cases": 20,
+  "generation_mode": "rules"
+}

@@ -1,0 +1,105 @@
+{
+  "dataset_size": 5,
+  "total_acceptance_criteria": 14,
+  "covered_acceptance_criteria": 14,
+  "overall_criteria_coverage_percent": 100.0,
+  "total_test_cases": 38,
+  "traceable_cases": 38,
+  "traceable_case_rate_percent": 100.0,
+  "complete_cases": 38,
+  "complete_case_rate_percent": 100.0,
+  "per_story_results": [
+    {
+      "feature": "User sign-in",
+      "acceptance_criteria": 3,
+      "criteria_covered": 3,
+      "criteria_coverage_percent": 100.0,
+      "test_cases": 8,
+      "traceable_cases": 8,
+      "traceable_case_rate_percent": 100.0,
+      "complete_cases": 8,
+      "complete_case_rate_percent": 100.0,
+      "unique_title_rate_percent": 100.0,
+      "test_types": {
+        "positive": 3,
+        "negative": 3,
+        "security": 1,
+        "usability": 1
+      },
+      "warnings": []
+    },
+    {
+      "feature": "Order quantity validation",
+      "acceptance_criteria": 2,
+      "criteria_covered": 2,
+      "criteria_coverage_percent": 100.0,
+      "test_cases": 5,
+      "traceable_cases": 5,
+      "traceable_case_rate_percent": 100.0,
+      "complete_cases": 5,
+      "complete_case_rate_percent": 100.0,
+      "unique_title_rate_percent": 100.0,
+      "test_types": {
+        "positive": 2,
+        "negative": 2,
+        "boundary": 1
+      },
+      "warnings": []
+    },
+    {
+      "feature": "Document upload",
+      "acceptance_criteria": 3,
+      "criteria_covered": 3,
+      "criteria_coverage_percent": 100.0,
+      "test_cases": 9,
+      "traceable_cases": 9,
+      "traceable_case_rate_percent": 100.0,
+      "complete_cases": 9,
+      "complete_case_rate_percent": 100.0,
+      "unique_title_rate_percent": 100.0,
+      "test_types": {
+        "positive": 3,
+        "negative": 3,
+        "boundary": 3
+      },
+      "warnings": []
+    },
+    {
+      "feature": "Profile update",
+      "acceptance_criteria": 3,
+      "criteria_covered": 3,
+      "criteria_coverage_percent": 100.0,
+      "test_cases": 9,
+      "traceable_cases": 9,
+      "traceable_case_rate_percent": 100.0,
+      "complete_cases": 9,
+      "complete_case_rate_percent": 100.0,
+      "unique_title_rate_percent": 100.0,
+      "test_types": {
+        "positive": 3,
+        "negative": 3,
+        "boundary": 2,
+        "usability": 1
+      },
+      "warnings": []
+    },
+    {
+      "feature": "Search filters",
+      "acceptance_criteria": 3,
+      "criteria_covered": 3,
+      "criteria_coverage_percent": 100.0,
+      "test_cases": 7,
+      "traceable_cases": 7,
+      "traceable_case_rate_percent": 100.0,
+      "complete_cases": 7,
+      "complete_case_rate_percent": 100.0,
+      "unique_title_rate_percent": 100.0,
+      "test_types": {
+        "positive": 3,
+        "negative": 3,
+        "usability": 1
+      },
+      "warnings": []
+    }
+  ]
+}
